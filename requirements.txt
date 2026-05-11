@@ -1,0 +1,15 @@
+selenium
+pytest
+pytest-html
+pytest-xdist
+pytest-rerunfailures
+pytest-order
+pytest-dependency
+pytest-mock
+webdriver-manager
+openpyxl
+allure-pytest
+faker
+requests
+configparser
+loguru
